@@ -1,0 +1,12 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+gensim
+nltk
+transformers
+torch
+streamlit
